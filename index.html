@@ -39,15 +39,95 @@
       </div>
       <div class="filters">
         <input id="search" placeholder="Search company, category, CVC, or business unit" />
-        <select id="stage"><option value="all">All stages</option></select>
-        <select id="followOn"><option value="all">All follow-on levels</option></select>
-        <button id="resetFilters" class="reset-button">Reset</button>
+        <select id="stage"><option value="all">All stages</option><option>Seed</option><option>Series B</option><option>Pre-Seed</option></select>
+        <select id="followOn"><option value="all">All follow-on levels</option><option>High</option><option>Medium</option></select>
+        <button class="reset-button" type="button">Reset</button>
       </div>
+
       <div class="results-bar">
-        <strong id="resultCount">Showing all companies</strong>
-        <span>Click any company card to expand the full partnership thesis.</span>
+        <strong>Showing 12 of 12 companies</strong>
+        <span>Use this as a work sample showing how Counterpart could turn CVC relationships into portfolio value.</span>
       </div>
-      <div id="cards" class="cards"></div>
+
+      <div id="cards" class="cards">
+        <article class="card">
+          <div class="card-top">
+            <div><p class="tag">Healthcare Revenue Cycle AI</p><h3>Arintra</h3></div>
+            <div class="score"><span>8.5</span><small>score</small></div>
+          </div>
+          <p class="problem">Health systems lose revenue and staff time when medical coding is manual, slow, or inconsistent.</p>
+          <div class="detail"><strong>CVC targets</strong><span>Optum Ventures, Kaiser Permanente Ventures, CVS Health Ventures</span></div>
+          <div class="detail"><strong>Business units</strong><span>Revenue cycle, payer operations, hospital finance, clinical documentation improvement</span></div>
+          <div class="detail"><strong>Intro value</strong><span>Can introduce provider and payer operators who care about coding accuracy, denial prevention, and faster reimbursement.</span></div>
+          <div class="thesis">AI-native vertical software for a painful healthcare workflow with measurable ROI.</div>
+          <div class="card-foot"><span>Seed</span><span>Follow-on: High</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div><p class="tag">AI Support Knowledge</p><h3>AptEdge</h3></div>
+            <div class="score"><span>8.3</span><small>score</small></div>
+          </div>
+          <p class="problem">Support engineers waste time searching tickets, docs, and internal conversations before resolving customer issues.</p>
+          <div class="detail"><strong>CVC targets</strong><span>Salesforce Ventures, ServiceNow Ventures, Zendesk Ventures</span></div>
+          <div class="detail"><strong>Business units</strong><span>Customer support, success operations, enterprise IT, support engineering</span></div>
+          <div class="detail"><strong>Intro value</strong><span>Could create customer discovery with large support organizations and validate whether AI retrieval improves resolution time.</span></div>
+          <div class="thesis">AI that compresses enterprise support workflows and improves customer retention.</div>
+          <div class="card-foot"><span>Seed</span><span>Follow-on: High</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div><p class="tag">Retail Inventory AI</p><h3>Simbe</h3></div>
+            <div class="score"><span>8.3</span><small>score</small></div>
+          </div>
+          <p class="problem">Retailers struggle with inventory accuracy, shelf visibility, stockouts, and labor constraints.</p>
+          <div class="detail"><strong>CVC targets</strong><span>Walmart, Target, Home Depot, Lowe's, Kroger, and retail-focused corporate investors</span></div>
+          <div class="detail"><strong>Business units</strong><span>Store operations, supply chain, merchandising, inventory planning</span></div>
+          <div class="detail"><strong>Intro value</strong><span>Can support pilot conversations where the ROI is tied to shrink reduction, labor efficiency, and better shelf availability.</span></div>
+          <div class="thesis">Robotics and AI for retail operations has a clear operator pain point and measurable store-level ROI.</div>
+          <div class="card-foot"><span>Series B</span><span>Follow-on: High</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div><p class="tag">Banking Data Infrastructure</p><h3>Boss Insights</h3></div>
+            <div class="score"><span>8.0</span><small>score</small></div>
+          </div>
+          <p class="problem">Financial institutions need cleaner data access from businesses to underwrite, lend, and monitor risk.</p>
+          <div class="detail"><strong>CVC targets</strong><span>FIS Ventures, Citi Ventures, Wells Fargo Strategic Capital, Visa Ventures</span></div>
+          <div class="detail"><strong>Business units</strong><span>Commercial banking, lending operations, underwriting, risk analytics</span></div>
+          <div class="detail"><strong>Intro value</strong><span>Can connect to banks and fintech platforms that need faster business data aggregation and underwriting workflows.</span></div>
+          <div class="thesis">Infrastructure layer that can make small business lending and banking workflows faster and more data-driven.</div>
+          <div class="card-foot"><span>Seed</span><span>Follow-on: Medium</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div><p class="tag">Customer Feedback AI</p><h3>BackEngine</h3></div>
+            <div class="score"><span>7.8</span><small>score</small></div>
+          </div>
+          <p class="problem">B2B companies often miss churn and expansion signals hidden inside calls, emails, and Slack conversations.</p>
+          <div class="detail"><strong>CVC targets</strong><span>HubSpot Ventures, Salesforce Ventures, Atlassian Ventures</span></div>
+          <div class="detail"><strong>Business units</strong><span>Customer success, revenue operations, product marketing, account management</span></div>
+          <div class="detail"><strong>Intro value</strong><span>Can test customer feedback loops with software companies that already track retention and expansion metrics.</span></div>
+          <div class="thesis">A workflow layer that helps B2B companies turn unstructured customer feedback into revenue actions.</div>
+          <div class="card-foot"><span>Pre-Seed</span><span>Follow-on: Medium</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div><p class="tag">Hospitality Operations</p><h3>Cloudbeds</h3></div>
+            <div class="score"><span>7.3</span><small>score</small></div>
+          </div>
+          <p class="problem">Hotels rely on fragmented tools across finance, operations, distribution, marketing, and guest experience.</p>
+          <div class="detail"><strong>CVC targets</strong><span>Amex Ventures, JetBlue Ventures, Citi Ventures</span></div>
+          <div class="detail"><strong>Business units</strong><span>Travel partnerships, merchant services, hospitality payments, loyalty, corporate travel</span></div>
+          <div class="detail"><strong>Intro value</strong><span>Can explore distribution, payments, loyalty, and corporate travel partnerships across strategic travel investors.</span></div>
+          <div class="thesis">Vertical SaaS platform that modernizes an operations-heavy legacy industry.</div>
+          <div class="card-foot"><span>Series B</span><span>Follow-on: Medium</span></div>
+        </article>
+      </div>
     </section>
 
     <section class="section split" id="memo">
