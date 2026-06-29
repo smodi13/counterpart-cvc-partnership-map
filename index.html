@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Counterpart CVC Partnership Map | Sahil Modi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="brand">Counterpart CVC Partnership Map</div>
+      <div class="navlinks"><a href="#map">Map</a><a href="#memo">Memo</a><a href="#methodology">Methodology</a></div>
+    </nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Work sample by Sahil Modi</p>
+        <h1>Turning corporate venture relationships into portfolio value</h1>
+        <p class="lede">A focused map of Counterpart portfolio companies, relevant corporate venture arms, likely business unit buyers, and partnership value drivers.</p>
+        <div class="cta-row"><a class="button" href="#map">Explore the map</a><a class="button ghost" href="#memo">Read the memo</a></div>
+      </div>
+      <div class="panel metrics">
+        <div><span id="metricCompanies">12</span><label>Companies mapped</label></div>
+        <div><span id="metricCVCs">30+</span><label>CVC targets</label></div>
+        <div><span id="metricScore">0.0</span><label>Average score</label></div>
+        <div><span>4</span><label>Scoring factors</label></div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="map">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Interactive dashboard</p>
+          <h2>Portfolio to CVC fit map</h2>
+        </div>
+        <p class="note">Scores are illustrative and based on strategic fit, urgency, budget owner clarity, and partnership likelihood.</p>
+      </div>
+      <div class="filters">
+        <input id="search" placeholder="Search company, category, CVC, or business unit" />
+        <select id="stage"><option value="all">All stages</option></select>
+        <select id="followOn"><option value="all">All follow-on levels</option></select>
+      </div>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section class="section split" id="memo">
+      <div class="memo-card">
+        <p class="eyebrow">One-page memo</p>
+        <h2>Why this matters for Counterpart</h2>
+        <p>Counterpart has a differentiated platform because it can connect enterprise software founders to corporate venture investors who can become customers, partners, and future capital providers. The practical question is not only which startup is attractive as an investment, but which startup can compound faster because of the right corporate relationships.</p>
+        <p>This project turns that idea into a repeatable workflow. For each company, I mapped the problem, likely corporate venture stakeholders, internal business unit buyers, partnership value, and follow-on capital potential. The goal is to show how an analyst can help convert a network into measurable portfolio support.</p>
+        <p>The highest scoring opportunities are companies where the pain is budgeted, the buyer is clear, and a CVC relationship can lead to both commercial validation and upstream capital. That makes healthcare revenue cycle AI, retail inventory AI, bank data orchestration, enterprise support AI, and data infrastructure especially strong fits.</p>
+      </div>
+      <div class="memo-card dark">
+        <p class="eyebrow">How I would use this on the team</p>
+        <ul>
+          <li>Build a CRM field structure for strategic intro tracking.</li>
+          <li>Score each company by customer intro value and follow-on capital fit.</li>
+          <li>Track outcomes after intros: meeting held, pilot started, deal signed, investor follow-up, or no fit.</li>
+          <li>Turn repeated signal into thematic sourcing areas for new investments.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="methodology">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Methodology</p>
+          <h2>Scoring logic</h2>
+        </div>
+      </div>
+      <div class="method-grid">
+        <div class="method"><strong>Strategic fit</strong><span>How directly the company maps to a corporate investor's strategy.</span></div>
+        <div class="method"><strong>Urgency</strong><span>Whether the problem is painful enough to drive near-term conversations.</span></div>
+        <div class="method"><strong>Budget owner</strong><span>Whether the likely buyer or operator is identifiable.</span></div>
+        <div class="method"><strong>Partnership likelihood</strong><span>Whether an intro could plausibly create a pilot, customer conversation, or capital conversation.</span></div>
+      </div>
+      <p class="disclaimer">This is an independent work sample built from public information. CVC targets are analytical recommendations and are not presented as confirmed Counterpart relationships or Counter Club members.</p>
+    </section>
+  </main>
+  <footer>Built by Sahil Modi for the Counterpart Ventures Analyst/Associate application.</footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
